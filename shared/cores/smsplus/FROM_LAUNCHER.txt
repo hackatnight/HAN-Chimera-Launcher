@@ -1,0 +1,7 @@
+SMS Plus (Game Gear, Master System, ColecoVision), from ESP32_P4_Launcher apps/sms/core (the launcher
+took it from RetroESP32_P4 / smsplusgx-go). Without smsplus_run.c (the launcher's odroid front end) and the
+zip loader (fileio.c, unzip/). Front end: apps/hn_sms (shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

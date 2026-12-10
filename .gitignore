@@ -1,0 +1,18 @@
+build/
+build_*/
+out/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+__pycache__/
+*.pyc
+.vscode/
+launcher/sdkconfig.*
+!launcher/sdkconfig.defaults
+
+# H@N-Chimera
+third_party/*
+!third_party/.gitkeep
+eim_config.toml
+apps/hn_*/*.papp

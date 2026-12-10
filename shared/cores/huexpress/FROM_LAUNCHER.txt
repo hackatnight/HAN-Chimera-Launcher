@@ -1,0 +1,8 @@
+HuExpress (PC Engine / TurboGrafx-16), moved here from the launcher's apps/pce/core (the launcher took it from
+RetroESP32_P4 / odroid-go-pcengine-huexpress). Without huexpress_run.c (the launcher's odroid front end), the
+SDL/Haiku/ Linux osd_*.c, huexpressd.c and zipmgr.c (headers kept: the core includes them). Front end:
+apps/hn_pce (shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

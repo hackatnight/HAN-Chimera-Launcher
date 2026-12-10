@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS "lx_app.c" "lx_services.c" "lx_svc_disp.c" "lx_svc_audio.c" "lx_svc_input.c" "lx_svc_thrd.c" "lx_svc_ui.c" "lx_svc_net.c" "lx_svc_ble.c" "lx_svc_ble_bd.c" "lx_bt.c" "lx_bt_usb.c" "lx_bt_speaker.c" "lx_bt_pads.c" "lx_bt_testpad.c" "lx_lpram.c" "lx_svc_usbh.c" "lx_svc_pwr.c" "lx_svc_irq.c" "lx_svc_codec.c" "lx_svc_cam.c" "lx_mp4.c" "lx_demux.c" "lx_svc_espn.c"
+    INCLUDE_DIRS "include"
+    PRIV_INCLUDE_DIRS "."
+    REQUIRES papp_abi esp_mm
+    PRIV_REQUIRES esp_driver_tsens lx_common bsp lx_comp lx_audio lx_input esp_timer heap esp_system lx_ui lx_net lwip mbedtls esp_hw_support fatfs bt espressif__esp_hosted usb lx_usbd esp_driver_gpio esp_driver_gptimer esp_hid esp_driver_jpeg espressif__esp_audio_codec
+)
+
+# BLE: esp_hosted 2.x starts the C6's controller on request; 1.4 (Tab5) runs it from the C6's boot
+idf_component_get_property(hosted_dir espressif__esp_hosted COMPONENT_DIR)
+file(STRINGS "${hosted_dir}/idf_component.yml" hosted_line REGEX "^version:")
+string(REGEX MATCH "[0-9]+" hosted_major "${hosted_line}")
+target_compile_definitions(${COMPONENT_LIB} PRIVATE LX_HOSTED_MAJOR=${hosted_major})
+
+# Test aid: idf.py -DLX_BT_TESTPAD=1 builds a launcher that poses as a BLE gamepad (lx_bt_testpad.c)
+if(LX_BT_TESTPAD)
+    target_compile_definitions(${COMPONENT_LIB} PRIVATE LX_BT_TESTPAD=1)
+endif()

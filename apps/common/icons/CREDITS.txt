@@ -1,0 +1,15 @@
+System tile icons (a26 a78 a800 col gb gba gbc genesis gg lynx neogeo nes pce sms snes spectrum .png)
+are made by make_system_icons.ps1 from these photos on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:<name>).
+The icons are cropped, scaled and composited versions of the photos.
+
+Public domain (Evan-Amos):
+  Game-Boy-FL.png, Nintendo-Game-Boy-Color-FL.png (modified by Gunnar), Nintendo-Game-Boy-Advance-Purple-FL.png,
+  NES-Console-Set.png, Game-Gear-Handheld.jpg, Sega-Master-System-Set.png, Atari-Lynx-I-Handheld.png,
+  Sega-Genesis-Mod1-Set.png, PC-Engine-Console-Set.png, Atari-2600-Wood-4Sw-Set.png, Atari-800-Computer-FL.jpg
+CC0 1.0 (OliverGalvin):
+  ColecoVision-wController-L.png
+CC BY-SA 3.0 (Evan-Amos), https://creativecommons.org/licenses/by-sa/3.0/ - snes.png, neogeo.png, a78.png are
+shared under the same licence:
+  SNES-Mod1-Console-Set.png, Neo-Geo-AES-Console-Set.png, Atari-7800-Console-Set.png
+CC BY-SA 2.5 (Bill Bertram), https://creativecommons.org/licenses/by-sa/2.5/ - spectrum.png is shared under the same licence:
+  ZXSpectrum48k.jpg

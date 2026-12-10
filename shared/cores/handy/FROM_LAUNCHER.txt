@@ -1,0 +1,7 @@
+Handy (Atari Lynx), moved here from the launcher's apps/lynx/core (the launcher took it from RetroESP32_P4 /
+handy-go). Without handy_run.cpp/.h (the launcher's odroid front end) and handy-go.cpp/.h (unused). Front end:
+apps/hn_lynx (shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

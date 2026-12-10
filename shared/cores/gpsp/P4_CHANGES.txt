@@ -1,0 +1,7 @@
+gpSP (GBA), from github.com/midworld/gpsp at 3f112ae (GPL-2.0-or-later), as carried by the launcher's
+apps/gba/core (ESP32_P4_Launcher), without the other CPUs' backends (3ds arm
+mips x86 jni tests tools). Front end: apps/hn_gba (on shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

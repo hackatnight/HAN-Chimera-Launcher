@@ -1,0 +1,7 @@
+gngeo (Neo Geo), from the launcher's apps/neogeo/core (gngeo from RetroESP32_P4: Generator 68K,
+MAME Z80, YM2610). Its platform layer (esp32_platform.c, neogeo_run.c) was not kept; apps/hn_neogeo/main.c
+replaces it.
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

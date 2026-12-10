@@ -1,0 +1,7 @@
+gwenesis (Genesis / Mega Drive), the launcher's copy (apps/genesis/core; from RetroESP32_P4, a snapshot of
+github.com/bzhxx/gwenesis 168e466, see README.md). Without genesis_run.c (the launcher's odroid front end).
+Front end: apps/hn_genesis (shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

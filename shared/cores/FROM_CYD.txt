@@ -1,0 +1,6 @@
+gnuboy (Game Boy / Color) and nofrendo (NES), from the H@N CYD-GBC project. Front ends: apps/hn_gb,
+apps/hn_nes (shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

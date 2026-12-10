@@ -1,0 +1,10 @@
+ProSystem (Atari 7800, Greg Stanton; GPL v2, License.txt): libretro's prosystem-libretro core/ at commit
+8a88014287c7a01cd568067e5a557d0a2b2a051f (2026-08-22), with the paged memory of the launcher's fork
+(apps/a78/core, from RetroESP32_P4). Without libretro.c, libretro_core_options*.h and BupChip.c/.h (BupChip
+sound needs its sample files beside the ROM). Front end: apps/hn_a78 (shared/frontend). Compared with the
+launcher's fork: the same CPU (Sally), MARIA and RIOT logic, plus POKEY at $0440/$0450/$0800, SOUPER carts
+(Rikki & Vikki), full states (TIA, POKEY, cart RAM) and a few more game list entries.
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.

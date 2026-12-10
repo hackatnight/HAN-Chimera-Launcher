@@ -1,0 +1,17 @@
+icon	file	fill	license	author	crop
+gb	Game-Boy-FL.png	0.86	Public domain	Evan-Amos	
+gbc	Nintendo-Game-Boy-Color-FL.png	0.86	Public domain	Evan-Amos (modified by Gunnar)	
+gba	Nintendo-Game-Boy-Advance-Purple-FL.png	0.92	Public domain	Evan-Amos	
+nes	NES-Console-Set.png	0.92	Public domain	Evan-Amos	0.3 0 1 1
+gg	Game-Gear-Handheld.jpg	0.94	Public domain	Evan-Amos	
+sms	Sega-Master-System-Set.png	0.92	Public domain	Evan-Amos	0 0 1 0.7
+col	ColecoVision-wController-L.png	0.92	CC0	OliverGalvin	0.2 0 1 1
+lynx	Atari-Lynx-I-Handheld.png	0.94	Public domain	Evan-Amos	
+snes	SNES-Mod1-Console-Set.png	0.88	CC BY-SA 3.0	Evan-Amos	0.42 0 1 1
+genesis	Sega-Genesis-Mod1-Set.png	0.94	Public domain	Evan-Amos	0.3 0 1 1
+neogeo	Neo-Geo-AES-Console-Set.png	0.94	CC BY-SA 3.0	Evan-Amos	0.47 0 1 1
+pce	PC-Engine-Console-Set.png	0.86	Public domain	Evan-Amos	0.46 0 1 1
+a26	Atari-2600-Wood-4Sw-Set.png	0.94	Public domain	Evan-Amos	0.1 0 1 1
+a78	Atari-7800-Console-Set.png	0.92	CC BY-SA 3.0	Evan-Amos	0.27 0 1 1
+a800	Atari-800-Computer-FL.jpg	0.94	Public domain	Evan-Amos	
+spectrum	ZXSpectrum48k.jpg	0.94	CC BY-SA 2.5	Bill Bertram	

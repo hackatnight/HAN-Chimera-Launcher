@@ -1,0 +1,8 @@
+atari800 (Atari 800 / XL / XE / 5200; GPL v2, Atari800 development team, libatari800 by Rob McMullen): the
+launcher's apps/a800/core (from RetroESP32_P4), with the Altirra OS, XL OS, 5200 OS and BASIC ROMs built in
+(roms_*.cpp). Without the launcher's front end (atari800_run.cpp, include/). Front end: apps/hn_a800
+(shared/frontend).
+
+Modified for the ESP32-P4 by H@N-Chimera (2026): files in this folder were changed from the
+original (porting, memory placement and speed). The changes are in the source files themselves;
+the original licence and notices are kept.
